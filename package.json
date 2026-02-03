@@ -1,0 +1,34 @@
+{
+  "name": "integration-testing-assignment",
+  "version": "1.0.0",
+  "description": "REST API for hex to RGB color conversion with unit and integration tests",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "set NODE_ENV=test&& mocha --reporter spec",
+    "dev": "set NODE_ENV=dev&& node ./src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roitonen/integration-testing-assignment.git"
+  },
+  "keywords": [ ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/roitonen/integration-testing-assignment/issues"
+  },
+  "homepage": "https://github.com/roitonen/integration-testing-assignment#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "supertest": "^7.2.2"
+  }
+}
+
+
